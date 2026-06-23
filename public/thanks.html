@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Message Sent</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background:
+          radial-gradient(circle at top left, rgba(34, 211, 238, 0.14), transparent 24%),
+          radial-gradient(circle at 80% 10%, rgba(139, 92, 246, 0.14), transparent 20%),
+          linear-gradient(180deg, #050810 0%, #08101a 100%);
+        color: #f8fafc;
+        font-family: "Plus Jakarta Sans", "Manrope", "Segoe UI", sans-serif;
+      }
+
+      .card {
+        width: min(100%, 560px);
+        padding: 40px 32px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 28px;
+        background: rgba(255, 255, 255, 0.06);
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+        backdrop-filter: blur(18px);
+        text-align: center;
+      }
+
+      .badge {
+        display: inline-block;
+        margin-bottom: 18px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(34, 211, 238, 0.12);
+        color: #baf4ff;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.05;
+      }
+
+      p {
+        margin: 18px 0 0;
+        color: #c4c8d0;
+        font-size: 1rem;
+        line-height: 1.8;
+      }
+
+      a {
+        display: inline-block;
+        margin-top: 26px;
+        padding: 14px 22px;
+        border-radius: 16px;
+        background: linear-gradient(135deg, #22d3ee, #3b82f6);
+        color: white;
+        text-decoration: none;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="badge">Message Sent</div>
+      <h1>Thanks for reaching out.</h1>
+      <p>Your message has been submitted successfully. I’ll review it and get back to you as soon as possible.</p>
+      <a href="/">Back to Portfolio</a>
+    </main>
+  </body>
+</html>
